@@ -586,7 +586,10 @@ class _CategorieGridScreenState extends State<CategorieGridScreen> {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (_) => LivreListScreen(categorieFilter: cat),
+                              builder: (_) => LivreListScreen(
+                                initialCategorieId: cat.id,
+                                initialCategorieLibelle: cat.libelle,
+                              ),
                             ),
                           );
                         },

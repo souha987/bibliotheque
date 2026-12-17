@@ -346,22 +346,23 @@ class _LecteurListScreenState extends State<LecteurListScreen> {
                       itemCount: prets.length,
                       itemBuilder: (_, i) {
                         final p = prets[i];
+                        final String textStatut = p.isRestitue ? 'Restitué' : (p.isEnRetard ? 'En retard' : 'En cours');
                         return ListTile(
                           leading: const Icon(Icons.bookmark_outline_rounded, color: BiblioTheme.primary),
                           title: Text(p.livreTitre ?? 'Livre'),
-                          subtitle: Text('Emprunté le : ${p.dateEmpruntFormatted}'),
+                          subtitle: Text('Emprunté le : ${p.dateEmprunt}'),
                           trailing: Container(
                             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                             decoration: BoxDecoration(
-                              color: p.estRendu ? const Color(0xFFDEF7EC) : (p.estEnRetard ? const Color(0xFFFDE8E8) : const Color(0xFFE1EFFE)),
+                              color: p.isRestitue ? const Color(0xFFDEF7EC) : (p.isEnRetard ? const Color(0xFFFDE8E8) : const Color(0xFFE1EFFE)),
                               borderRadius: BorderRadius.circular(8),
                             ),
                             child: Text(
-                              p.statutLibelle,
+                              textStatut,
                               style: TextStyle(
                                 fontSize: 11,
                                 fontWeight: FontWeight.bold,
-                                color: p.estRendu ? const Color(0xFF03543F) : (p.estEnRetard ? const Color(0xFF9B1C1C) : const Color(0xFF1E429F)),
+                                color: p.isRestitue ? const Color(0xFF03543F) : (p.isEnRetard ? const Color(0xFF9B1C1C) : const Color(0xFF1E429F)),
                               ),
                             ),
                           ),

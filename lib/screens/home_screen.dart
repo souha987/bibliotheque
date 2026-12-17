@@ -5,7 +5,6 @@ import '../sql_helper.dart';
 import '../models/livre.dart';
 import '../widgets/biblio_theme.dart';
 import 'lecteur_list_screen.dart';
-import 'emprunt_form_screen.dart';
 import 'livre_detail_screen.dart';
 import 'livre_form_screen.dart';
 import 'main_shell_screen.dart';
@@ -58,8 +57,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _navigateToNewEmprunt() async {
-    final res = await Navigator.push(context, MaterialPageRoute(builder: (_) => const EmpruntFormScreen()));
-    if (res == true) _loadDashboardData();
+    MainShellScreen.of(context)?.switchTab(2);
   }
 
   @override
