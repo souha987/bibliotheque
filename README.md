@@ -6,10 +6,10 @@ Application mobile & desktop de gestion de bibliothèque développée avec **Flu
 
 Découvrez l'exécution complète de l'application (de l'écran d'accueil jusqu'au scanner ISBN) dans la vidéo ci-dessous :
 
-<video src="docs/bibliotheque_demo.mp4" controls width="360"></video>
+https://github.com/user-attachments/assets/a2046267-2b53-45a5-b014-d544a436b96f
 
 > [!NOTE]
-> Si le lecteur vidéo ne s'affiche pas directement, vous pouvez ouvrir ou télécharger [`docs/bibliotheque_demo.mp4`](docs/bibliotheque_demo.mp4).
+> La vidéo est également archivée dans le dépôt : [`docs/bibliotheque_demo.mp4`](docs/bibliotheque_demo.mp4) ([Télécharger directement](https://github.com/souha987/bibliotheque/raw/main/docs/bibliotheque_demo.mp4)).
 
 ## Fonctionnalités principales
 
